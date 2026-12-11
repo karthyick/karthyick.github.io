@@ -57729,7 +57729,7 @@ const config = {
     about: {
       p: "Introduction",
       h2: "Overview.",
-      content: `Lead AI/ML Engineer at Appian. I do applied LLM research and ship it to production. At Appian I designed REX, an AI-native autonomous engineering pipeline that delivered a ~70% productivity gain, and built a vendor-agnostic LLM tracing and evaluation service on OTel/OpenInference standards. My paper, Evaluation-First Generation (EFA), has the model write its own rubric before it generates: 96.2% all-pass on MT-Bench against 92.5% for the best baseline. I trained TinyStories-24.5M, a 24.5M-parameter LLM, from scratch (Llama 2 architecture, perplexity 8.65) and LoRA fine-tuned a 9B model to 91.7% domain accuracy. In the open: 8 PyPI packages and 8 VS Code extensions, 28K+ downloads, all tried first at aichargeworks.com. Quantum Computing (MIT xPRO) · PG in AI/ML (IIT Roorkee) · PG in Cloud Computing (Great Lakes) · Azure certified (AZ-900, AI-900, DP-900, PL-900).`
+      content: `Lead AI/ML Engineer at Appian. I do applied LLM research and ship it to production. At Appian I designed REX, an AI-native autonomous engineering pipeline that delivered a ~70% productivity gain, and built a vendor-agnostic LLM tracing and evaluation service on OTel/OpenInference standards. My paper, Evaluation-First Generation (EFA), has the model write its own rubric before it generates: 96.2% all-pass on MT-Bench against 92.5% for the best baseline. I trained TinyStories-24.5M, a 24.5M-parameter LLM, from scratch (Llama 2 architecture, perplexity 8.65) and LoRA fine-tuned a 9B model to 91.7% domain accuracy. In the open: 8 PyPI packages and 8 VS Code extensions, 31K+ downloads, all tried first at aichargeworks.com. Quantum Computing (MIT xPRO) · PG in AI/ML (IIT Roorkee) · PG in Cloud Computing (Great Lakes) · Azure certified (AZ-900, AI-900, DP-900, PL-900).`
     },
     experience: {
       p: "What I have done so far",
@@ -57819,7 +57819,7 @@ const stats = [
     gradient: "blue-text-gradient"
   },
   {
-    value: "28K+",
+    value: "31K+",
     label: "downloads, 8 PyPI packages + 8 VS Code extensions",
     gradient: "pink-text-gradient"
   },
@@ -57945,7 +57945,7 @@ const experiences = [
       "Published Evaluation-First Generation (EFA, 2026): the model writes its rubric first and generates against it. 96.2% all-pass on MT-Bench vs 92.5% for the best baseline (Self-Refine), 80 prompts x 12 methods = 960 runs. rubricon on PyPI is the reference implementation.",
       "Trained TinyStories-24.5M from scratch (Llama 2 architecture: RoPE, SwiGLU, RMSNorm, Flash Attention; perplexity 8.65) — published on Hugging Face with live inference.",
       "LoRA fine-tuned a 9B-parameter model to 91.7% domain accuracy (bf16 LoRA, single-GPU RTX 5090).",
-      "8 PyPI packages (22,951 downloads) incl. tracemaid, rubricon, distill-json, semantic-llm-cache; 8 VS Code extensions (5,518 installs); shipped multiple MCP servers.",
+      "8 PyPI packages (26,185 downloads) incl. tracemaid, rubricon, distill-json, semantic-llm-cache; 8 VS Code extensions (5,636 installs); shipped multiple MCP servers.",
       "Built a production voice AI agent (Alexa → FastAPI → LLM intent routing, 20 action types) and an autonomous dev → review → QA → E2E-test multi-agent platform with multi-LLM orchestration."
     ]
   },
@@ -58096,7 +58096,7 @@ const projects = [
     name: "tracemaid",
     kind: "PyPI",
     description: "OpenTelemetry traces turned into Mermaid diagrams you can actually read.",
-    stat: "4,570",
+    stat: "4,662",
     statLabel: "downloads",
     tags: [
       { name: "opentelemetry", color: "blue-text-gradient" },
@@ -58109,7 +58109,7 @@ const projects = [
     name: "rubricon",
     kind: "PyPI",
     description: "Specification-first generation: write the rubric, then generate against it. Reference implementation of the EFA paper.",
-    stat: "4,333",
+    stat: "4,411",
     statLabel: "downloads",
     tags: [
       { name: "llm-evaluation", color: "blue-text-gradient" },
@@ -58122,7 +58122,7 @@ const projects = [
     name: "distill-json",
     kind: "PyPI",
     description: "Lossless JSON compression for LLM payloads: 60-85% token reduction, 6.6x ratio.",
-    stat: "3,278",
+    stat: "3,705",
     statLabel: "downloads",
     tags: [
       { name: "token-economics", color: "orange-text-gradient" },
@@ -58135,7 +58135,7 @@ const projects = [
     name: "semantic-llm-cache",
     kind: "PyPI",
     description: "Cache by meaning, not by string. One decorator, and 20-40% of calls never leave the process.",
-    stat: "2,987",
+    stat: "3,345",
     statLabel: "downloads",
     tags: [
       { name: "caching", color: "blue-text-gradient" },
@@ -58150,7 +58150,7 @@ const projects = [
     name: "auto-any",
     kind: "PyPI",
     description: "Browser and task automation that replays: every run is a signed receipt.",
-    stat: "3,728",
+    stat: "5,587",
     statLabel: "downloads",
     tags: [
       { name: "automation", color: "green-text-gradient" },
@@ -58163,7 +58163,7 @@ const projects = [
     name: "clinotes",
     kind: "PyPI",
     description: "Git-native project memory for coding agents: decisions as Markdown, MCP-ready.",
-    stat: "2,029",
+    stat: "2,201",
     statLabel: "downloads",
     tags: [
       { name: "agent-memory", color: "pink-text-gradient" },
@@ -58176,7 +58176,7 @@ const projects = [
     name: "langgraph-crosschain",
     kind: "PyPI",
     description: "Direct node-to-node communication across separate LangGraph chains.",
-    stat: "1,290",
+    stat: "1,411",
     statLabel: "downloads",
     tags: [
       { name: "langgraph", color: "green-text-gradient" },
@@ -58191,7 +58191,7 @@ const projects = [
     name: "context-rainbow",
     kind: "PyPI",
     description: "Color-aware context routing: progressive knowledge loading instead of bulk stuffing.",
-    stat: "736",
+    stat: "863",
     statLabel: "downloads",
     tags: [
       { name: "context-engineering", color: "blue-text-gradient" },
@@ -58205,8 +58205,8 @@ const projects = [
   {
     name: "VS Code extensions",
     kind: "Marketplace · krextensions",
-    description: "8 editor tools on the VS Code Marketplace. Python Venv Activator (2,799) and Code to Flowchart (2,497) lead the set.",
-    stat: "5,518",
+    description: "8 editor tools on the VS Code Marketplace. Python Venv Activator (2,863) and Code to Flowchart (2,545) lead the set.",
+    stat: "5,636",
     statLabel: "installs across 8 extensions",
     tags: [
       { name: "vscode", color: "blue-text-gradient" },
